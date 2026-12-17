@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emmanuel SADISA - Mes Coordonnées</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <p class="menu"><a href="index.html">Acceuil</a> <a href="loisirs.html">Mes loisirs</a> <a href="contact.html">Me contacter</a></p>
+    <h1>Me contacter</h1>
+    <p>Kintélé, Brazzaville, République du Congo</p>
+    <p>Téléphone : <a href="tel:+242061234567">06 123 45 67</a></p>
+    <p>Email : <a href="mailto:emmanuelsadisa@exemple.cg">emmanuelsadisa@exemple.cg</a> </p>
+    <h2>Écrivez-moi</h2>
+    <form action="mailto:emmanuelsadisa@exemple.cg" method="post"  enctype="text/plain">
+        <label for="nom">Votre nom</label>
+    <input id="nom" name="nom" type="text" required>
+
+    <label for="courriel">Votre adresse mail</label>
+    <input id="courriel" name="courriel" type="email" required>
+
+    <label for="objet">Objet</label>
+    <select id="objet" name="objet">
+        <option>Proposition  de Stage</option>
+        <option>Projet Web</option>
+        <option>Autre</option>
+    </select>
+
+    <label for="message">Votre message</label>
+    <textarea id="message" name="message" rows="5" maxlength="500" required></textarea>
+    
+    <label><input type="checkbox" name="copie"> Recevoir une copie</label>
+
+    <button type="submit">Envoyer</button>
+    </form>
+    <p><a href="index.html">← Retour à l’accueil</a></p>
+</body>
+</html>
